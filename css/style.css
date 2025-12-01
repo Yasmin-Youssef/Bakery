@@ -1,0 +1,502 @@
+/* Start Global Style */
+*
+{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+.font_text
+ {
+     font-family: "Alegreya Sans", sans-serif;
+ }
+ .font_h
+ {
+     font-family: "Alegreya", serif;
+
+ }
+ .container
+ {
+    width: 90%;
+    margin: auto;
+ }
+ .clearFix
+ {
+    clear: both;
+ }
+ /* Navbar Section  */
+
+ .nav_section
+ {
+    
+    position: sticky;
+    top: 0;
+    right: 0;
+    left: 0;
+ }
+ .container img
+ {
+    width: 15%;
+
+    display: inline-block;
+    margin: 10px;
+ }
+.container ul
+{
+    width: 80%;
+    display: inline-block   ;
+    list-style: none;
+}
+
+.container ul li a 
+{
+    float: right;
+    text-decoration: none;
+    margin: 5px;
+    padding: 15px;
+    text-transform: capitalize;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+
+}
+.container ul li a:hover
+{
+    color: rgb(142, 119, 84);
+}
+
+/* End Navbar Section */
+/* Start  Home Section */
+.heading
+{
+    background-image: url(../images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-size: 100% 100%;
+    height: 100vh;
+}
+.bgcol
+{
+    background-color: rgba(0, 0, 0, 0.053);
+    height: 100vh;
+}
+.heading-contain
+{
+    margin: auto;
+    color: #fff;
+    margin: 200px;
+
+}
+.heading-contain .pp1
+{
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 18px;
+}
+.heading-contain .font_h
+{
+    font-size: 76px;
+    font-weight: 400;
+    margin-bottom:5px ;
+}
+.heading-contain .pp2
+{
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    margin: 10px 0 50px 0;
+}
+.heading-contain .btn
+{
+    border-radius: 4px ;
+    border: 2px solid transparent;
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+    text-transform: capitalize;
+    margin-top:50px ;
+    padding: 15px 28px;
+    font-weight: 700;
+}
+.heading-contain .btn:hover
+{
+    color: rgb(51, 51, 51);
+    background-color:#fff ;
+}
+
+.heading-contain .btn1
+{
+    background-color: rgb(142, 119, 84);
+
+} 
+.heading-contain .btn2
+{
+    border: 2px solid #fff;
+    margin-left: 10px;
+
+}
+.heading-contain .button
+{
+    margin-top: 20px;
+}
+/* End Heading Section  */
+/* Start Who We Are */
+.whoweare .container
+{
+    margin-block:30px ;
+}
+.whoweare_img
+{
+    width: 50%;
+    display: inline-block;
+    padding: 10px;
+    vertical-align: middle;
+
+}
+.whoweare_img img{
+    width: 100%;
+}
+.whoweare_contain
+{
+    display: inline-block;
+    width: 40%;
+    padding-right:15px ;
+    vertical-align:middle;
+    padding-left:50px ;
+    
+}
+.whoweare_contain .left 
+{
+    text-align: left;
+}
+.item1 img
+{
+    display: inline-block;
+    width: 10%; 
+    vertical-align: middle;
+    border-radius: 50%;
+    border: 1px solid rgba(142, 119, 84,0.3);
+}
+.item1 p
+{
+    display: inline-block;
+    vertical-align: middle;
+}
+.whoweare_contain .font_h{
+    color: rgb(48, 48, 48);
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom:25px ;
+}
+.whoweare_contain .font_text{
+    color: 
+rgb(104, 104, 104);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 30px;
+    padding-bottom: 20px;
+
+}
+/* End  Who We Are */
+
+/* Start Our Location */
+.ourlocation
+{
+    background-color: #F8F8F8;
+     padding: 90px 50px;
+}
+.ourlocation_contain
+{
+    display: inline-block;
+    width: 45%;
+    vertical-align: middle;
+}
+.ourlocation_contain .left
+{
+    text-align: left;
+}
+.ourlocation_img
+{
+    display: inline-block;
+    width: 50%;
+    vertical-align: middle;
+}
+.ourlocation_img img{
+    width: 100%;
+    
+}
+.ourlocation_contain h2{
+    font-size: 32px;
+    color: rgb(48, 48, 48);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+.ourlocation_contain p
+{
+    font-size: 17px;
+    color:rgb(104, 104, 104);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+/* start Our Baking */
+
+.ourbaking 
+{
+    padding-block:70px;
+}
+
+.container h2
+{
+    font-size: 30px;
+    font-weight: 400;
+    color: rgb(48, 48, 48);
+}
+.container p
+{
+    font-size: 17px;
+    font-weight: 400;
+    color:rgb(136, 136, 136);
+    margin-top: 17px;
+}
+.ourbaking_contain
+{
+    width: 33.333%;
+    float: left;
+    padding-inline: 20px;
+}
+.ourbaking_contain img
+{
+    width: 100%;
+    padding-block:20px ;
+}
+.ourbaking_contain h3{
+    color: rgb(48, 48, 48);
+    font-size: 22px;
+    font-weight: 400;
+}
+/*  End Our Baking  */
+/*  Start ContactInfo */
+.ContactInfo
+{
+    background-color: #F8F8F8;
+    padding-block:70px ;
+}
+.ContactInfo_contain 
+{
+    padding-inline: 20px;
+    width:50%;
+    float: left;
+    text-align: left;
+}
+.ContactInfo_contain h2{
+    color: rgb(48, 48, 48);
+    font-size: 32px;
+    font-weight: 400;
+}
+.ContactInfo_contain p
+{
+    color:rgb(104, 104, 104);
+    font-size: 17;
+    font-weight: 400;
+}
+.ContactInfo_img
+{
+    width: 50%;
+    float: left;
+}
+.ContactInfo_img img
+{
+    width: 100%;
+    background-color: cadetblue;
+    padding-inline:15px ;
+}
+
+
+.ContactInfo_contain .left  
+{
+    text-align : left;
+    margin-block: 20px;
+}
+.ContactInfo_contain ul
+{
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+.ContactInfo_contain li
+{
+    list-style: none;
+    float: left;
+    vertical-align: middle;
+}
+.ContactInfo_contain img
+{
+    float: left;
+    width: 8%;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    background-color: #8E7754;
+    vertical-align: middle;
+}
+.ContactInfo_contain li p
+{
+    width: 90%;
+    vertical-align: middle;
+    text-align: left;
+}
+/* End ContactInfo*/
+/* Start Footer */
+.footer_0ne
+{
+    background-color: #403D38;
+}
+.footer_0ne .container
+{
+    padding: 20px 0 50px 0;
+}
+.upper_footer_contain
+{
+    float: left;
+    width: 25%;
+    margin: 10px;
+    margin: 0;
+}
+.upper_footer_contain h4
+{
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom:20px ;
+
+}
+.upper_footer_contain ul li .left
+{
+    color: rgb(150, 150, 150);
+    font-size: 15px;
+    font-weight:400;
+    width: 90%;
+    vertical-align: middle;
+    text-align: left;
+}
+.upper_footer_contain ul li img
+{
+    width: 8%;
+   float: left;
+    vertical-align: middle;
+margin: 0;
+}
+.upper_footer_contain ul li .brd
+{
+    border-bottom: 1px solid
+    rgba(150, 150, 150,0.3) ;
+    padding-bottom: 10px;
+    width: 100%;
+}
+.upper_footer_contain .image
+{
+    background-image: url(../images/contact-details-map.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+ .upper_footer_contain .loog1
+
+{
+    width:15%;
+    float: left;
+    vertical-align: middle;
+    margin-top: 0;
+}
+.upper_footer_contain .image li
+{
+    padding-block:30px ;
+    margin: 3px;
+}
+.upper_footer_contain ul li a
+{
+ 
+    width: 80%;
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    padding-block:10px ;
+    vertical-align:middle;
+    font-size: 16px;
+    font-weight: 400;
+     color: rgb(150, 150, 150)
+}
+
+.upper_footer_contain ul li a:hover
+{
+    color: #fff;
+}
+
+.footertwo
+{
+    background-color: #353330;
+    padding-block:40px ;
+}
+.lower_footer
+{
+    color: (119, 119, 119);
+font-size: 15px;
+font-weight: 400;
+width: 30%;
+text-align: center;
+margin: auto;
+
+}
+
+.footertwo img
+{
+    width: 100%;
+}
+.footertwo p
+{
+     color: rgb(119, 119, 119);
+     font-size: 15px;
+     font-weight: 400;
+     margin-top: 10px;
+}
+.footertwo ul
+{
+    width: 20%;
+    margin: auto;
+    padding-block: 10px;
+}
+.footertwo ul li 
+{
+    width: 20%;
+    float: left;
+    list-style: none;
+    margin-inline: 2px;
+}
+.footertwo ul li img
+{
+    width: 100%;
+    background-color: #403D38;
+    border-radius: 50%;
+}
+.footertwo ul li .one:hover
+{
+    background-color: #3B5998;
+    color: #fff;
+}
+.footertwo ul li .two:hover
+{
+    background-color: #DD4B39;
+        color: #fff;
+
+}
+.footertwo ul li .three:hover
+{
+    background-color: #007BB5;
+        color: #fff;
+
+}
+.footertwo ul li .four:hover
+{
+    background-color: #00ACED;
+        color: #fff;
+
+}
